@@ -1,0 +1,40 @@
+# Environment & Secret Files (Never Commit)
+.env
+.env.*
+!.env.example
+!**/.env.example
+firmware/secrets.h
+firmware/**/secrets.h
+
+# Python & Virtual Environments
+.venv/
+venv/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Node & Frontend Builds
+node_modules/
+dist/
+build/
+
+# Firmware / PlatformIO Build Artifacts
+firmware/.pio/
+
+# OS, IDE & Antigravity Scratch Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+.gemini/
+.antigravity/
+scratch/
